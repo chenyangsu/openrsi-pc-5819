@@ -1,0 +1,9 @@
+D4 PantheonPlus - DESY5: 334 SNe (190 LOWZ, 144 DES) step -0.0331 [-0.0487,-0.0175] median-step -0.0408 | DES slope -0.0546/z [-0.1531,+0.0496] | Om_B->0.3191  Om_A->0.3685
+D4 PantheonPlus - DESDovekie: 338 SNe (191 LOWZ, 147 DES) step -0.0334 [-0.0494,-0.0171] median-step -0.0316 | DES slope -0.1228/z [-0.2160,-0.0298] | Om_B->0.3028  Om_A->0.3689
+D4 DESY5 - DESDovekie: 1718 SNe (186 LOWZ, 1532 DES) step +0.0111 [+0.0065,+0.0157] median-step +0.0127 | DES slope -0.0256/z [-0.0355,-0.0154] | Om_B->0.3404  Om_A->0.3409
+D5 zero_point_DESrows {'a_DES5YR_full': 0.3524, 'b_DES5YR_common': 0.3533, 'c_swap_mu_LOWZ': 0.341, 'd_swap_mu_DES_too': 0.3387, 'e_swap_cov': 0.3356, 'f_swap_z': 0.3356, 'g_Dovekie_full': 0.3307, "c'_swap_mu_DES_first": 0.351}
+D5 zero_point_allrows {'a_DES5YR_full': 0.3524, 'b_DES5YR_common': 0.3533, 'c_swap_mu_LOWZ': 0.3422, 'd_swap_mu_DES_too': 0.3387, 'e_swap_cov': 0.3356, 'f_swap_z': 0.3356, 'g_Dovekie_full': 0.3307, "c'_swap_mu_DES_first": 0.3498}
+D5 LOWZ mu change relative to DES rows: mean -0.0111 median -0.0128
+D7 PantheonPlus x DESY5: rho 0.157 (stat only) .. 0.502 (stat+sys); linear sd 0.0181 0.0168
+D7 PantheonPlus x DESDovekie: rho 0.164 (stat only) .. 0.459 (stat+sys); linear sd 0.0181 0.0152
+D7 DESY5 x DESDovekie: rho 0.492 (stat only) .. 1.017 (stat+sys); linear sd 0.0168 0.0152

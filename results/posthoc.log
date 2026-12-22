@@ -1,0 +1,29 @@
+A {'n_triple_lowz': 183, 'n_triple_des': 144, 'dov_minus_des5_LOWZ_triple': -0.01143225716588903, 'dov_minus_des5_DES_triple': -0.00940864719321127, 'dov_minus_des5_DES_notinP': 0.000976113253474368, 'median_z_DES_triple': 0.33003, 'median_z_DES_all': 0.516185, 'note': 'zero point = mean over all common DES rows'}
+B Union3 zmin_0.05 nodes 21 Om 0.3566 +- 0.0277
+B Union3 zmin_0.1  nodes 20 Om 0.3376 +- 0.0278
+B Union3 zmin_0.15 nodes 19 Om 0.3266 +- 0.0290
+B Union3 zmin_0.2  nodes 18 Om 0.3107 +- 0.0304
+B Union3 zmin_0.3  nodes 16 Om 0.3541 +- 0.0437
+B Union3 zmax_0.4  nodes  8 Om 0.3948 +- 0.0453
+B Union3 zmax_0.6  nodes 12 Om 0.3644 +- 0.0326
+B Union3 zmax_0.8  nodes 16 Om 0.3747 +- 0.0299
+B Union3 zmax_1    nodes 18 Om 0.3601 +- 0.0286
+D {'Om_Ctot': (0.33070909898510725, 0.015275939162908633), 'Om_stat_plus_sum_sys': (0.3307300312617714, 0.015276558159868017), 'diff': 2.0932276664165084e-05}
+E {'PantheonPlus': {'delta': 0.0051945097327145175, 'sd': 0.013446773235558915}, 'DESY5': {'delta': 0.03546253026634615, 'sd': 0.016683160265731717}, 'DESDovekie': {'delta': 0.03558856356586057, 'sd': 0.01617430084637824}, 'closure_DESY5_minus_PantheonPlus': {'offset_difference': 0.030268020533631635, 'sd_if_independent': 0.0214276351215115, 'matched_step_B_minus_P': 0.03312353501254151, 'matched_step_sd': 0.007909395690757421, 'difference': -0.002855514478909877}, 'closure_DESDovekie_minus_PantheonPlus': {'offset_difference': 0.030394053833146053, 'sd_if_independent': 0.021033870740253573, 'matched_step_B_minus_P': 0.03342772337911015, 'matched_step_sd': 0.008174678147048751, 'difference': -0.0030336695459640996}}
+F {'PantheonPlus_minus_DESY5': {'sd_sys_A': 0.016762877200402558, 'sd_tot_A': 0.023488461416891083, 'sd_sys_B': 0.017821652873310678, 'sd_tot_B': 0.02352388169042668, 'sd_sys_quadrature': 0.02446641296088494}, 'PantheonPlus_minus_DESDovekie': {'sd_sys_A': 0.016313196054964427, 'sd_tot_A': 0.023103425529011963, 'sd_sys_B': 0.018265268963082074, 'sd_tot_B': 0.024001272526205663, 'sd_sys_quadrature': 0.024489598114739167}, 'DESY5_minus_DESDovekie': {'sd_sys_A': 0.02205338762294432, 'sd_tot_A': 1.0082790590233635, 'sd_sys_B': 0.021551383372593665, 'sd_tot_B': 1.0726167522023653, 'sd_sys_quadrature': 0.03083527251250328}}
+G {"PantheonPlus_minus_DESY5": {"n_SNe": 334, "n_lowz": 190, "n_des": 144, "step_mean": -0.03312353501253895, "step_ci95": [-0.04868986660099086, -0.017533440531116985]}, "PantheonPlus_minus_DESDovekie": {"n_SNe": 338, "n_lowz": 191, "n_des": 147, "step_mean": -0.033427723379112706, "step_ci95": [-0.04948200527505291, -0.017277716800631466]}, "DESY5_minus_DESDovekie": {"n_SNe": 1659, "n_lowz": 186, "n_des": 1473, "step_mean": 0.010998765740314935, "step_ci95": [0.006307629722094458, 0.015624392245910319]}, "D5_LOWZ_swap_goodrows_zero_point": {"c_des_good": 0.007111561439239753, "n_des_good": 1473, "n_des_all": 1532, "Om_common": 0.3532731558118133, "Om_after_LOWZ_swap": 0.3411243110933481, "dOm": -0.012148844718465168, "LOWZ_mu_change_vs_DES": -0.010998765740314935}}
+C lambda_ref -0.0160, stat' only 0.3479+-0.0129, sum/total diag 1.750
+   BS21        0.3322 +- 0.0182 shift +0.0001
+   C11         0.3317 +- 0.0182 shift -0.0004
+   CALIB       0.3414 +- 0.0157 shift +0.0093
+   CSP_RECAL   0.3323 +- 0.0181 shift +0.0002
+   G10         0.3328 +- 0.0182 shift +0.0007
+   HSTCALSPEC  0.3333 +- 0.0179 shift +0.0012
+   JLA_SALT2   0.3349 +- 0.0174 shift +0.0028
+   MASSSTEP    0.3316 +- 0.0182 shift -0.0006
+   MWCOLORLAW  0.3332 +- 0.0182 shift +0.0011
+   MWEBV       0.3368 +- 0.0177 shift +0.0047
+   SCATTERMOD  0.3339 +- 0.0181 shift +0.0018
+   SPECEFF     0.3308 +- 0.0181 shift -0.0013
+   VPEC        0.3361 +- 0.0183 shift +0.0040
+   ZSHIFT      0.3343 +- 0.0171 shift +0.0022

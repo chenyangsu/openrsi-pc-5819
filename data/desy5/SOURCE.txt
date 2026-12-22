@@ -1,0 +1,10 @@
+source: https://github.com/des-science/DES-SN5YR (tag 1.3) @ e3493cb3b9505fc1f3f392d887364b50dae21439
+downloaded: 2026-12-22T09:22:07Z
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv
+95ab1e9f5460a056de37d2b4e28df73ce0c7fd471baba9fb37f1667f41b7901c  DES-SN5YR_HD.csv
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/DES-SN5YR_HD%2BMetaData.csv
+80e081d13145a7ee66730b59826ed83e6414087fd1e26a5a206a196f650f02c5  DES-SN5YR_HD+MetaData.csv
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/STAT%2BSYS.txt.gz
+20bc94a881893235a94fc5a1b1c995f4b35bfae333996c2a0ce2696cb05381f2  STAT+SYS.txt.gz
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/README.md
+51608e967635573ae40fbc61d02b3f9d8b37194b21f082b85a62d906a75fc9b2  README.md

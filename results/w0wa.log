@@ -1,0 +1,9 @@
+BAO: LCDM chi2 10.282 Om 0.2972 | w0wa chi2 5.618 [ 0.386 -0.18  -2.712]
+PantheonPlus Q_LCDM 2.97 (p 0.085) | Q_w0wa 3.26 (p1 0.071 p3 0.353) | joint w0wa [ 0.305 -0.89  -0.213] dchi2 4.90 | joint LCDM+offset dchi2 1.74, Q 1.41
+              SN-only w0wa [ 0.176 -0.798  0.573] chi2 drop 0.52
+DESY5        Q_LCDM 8.66 (p 0.003) | Q_w0wa 5.62 (p1 0.018 p3 0.131) | joint w0wa [ 0.321 -0.782 -0.724] dchi2 13.58 | joint LCDM+offset dchi2 12.68, Q 0.60
+              SN-only w0wa [ 0.42  -0.758 -3.   ] chi2 drop 5.88
+DESDovekie   Q_LCDM 3.62 (p 0.057) | Q_w0wa 5.87 (p1 0.015 p3 0.118) | joint w0wa [ 0.314 -0.843 -0.534] dchi2 7.20 | joint LCDM+offset dchi2 8.53, Q 0.02
+              SN-only w0wa [ 0.41  -0.788 -3.   ] chi2 drop 4.79
+Union3       Q_LCDM 4.61 (p 0.032) | Q_w0wa 2.61 (p1 0.106 p3 0.456) | joint w0wa [ 0.331 -0.696 -1.004] dchi2 10.07
+              SN-only w0wa [ 0.41  -0.628 -3.   ] chi2 drop 3.40

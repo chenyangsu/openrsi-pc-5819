@@ -1,0 +1,59 @@
+{
+ "problem": "PC-5819",
+ "written_at_local": "2026-12-22T01:32 PST (before any subsample, cut, offset, leave-one-out or covariance-group fit to real data; only full-sample validation fits had been run, results/validation.json)",
+ "common_settings": {
+  "model": "flat LCDM, late-time distances, Or=7.88e-5; SN-only fits with absolute magnitude M free (flat prior, analytic marginalisation = profiling for linear nuisances); Omega_m flat prior [0.01,0.99], grid step 5e-4",
+  "estimator": "posterior mean and sd of Omega_m (also MAP and 16/84% quantiles)",
+  "bao_reference": "DESI DR2 BAO alone, flat LCDM, flat priors Omega_m [0.01,0.99], hrd [80,125] Mpc: posterior of Omega_m held fixed (BAO data are never cut)",
+  "compilations_primary": ["PantheonPlus (z_HD>0.01, 1590 rows)", "DESY5 (DES-SN5YR, 1829)", "DESDovekie (1820)"],
+  "union3": "compressed 22-node spline likelihood: no SN-level subsample, survey, offset or covariance-group refit is possible; only full fit and node-level z_min/z_max cuts as an approximate secondary analysis (not in any test family)",
+  "lowz_group_rule": "LOWZ = all rows whose IDSURVEY has maximum z_HD < 0.1 within that compilation (P+: CSP, CNIa0.02, LOWZ/JRK07, LOSS1, SOUSA, LOSS2, CFA1, CFA2, CFA3S, CFA3K, CFA4p2, CFA4p3, FOUND; DES-SN5YR and Dovekie: all non-DES rows)"
+ },
+ "tension_metrics": {
+  "T_gauss": "(Om_SN - Om_BAO)/sqrt(sd_SN^2 + sd_BAO^2) with posterior means/sds",
+  "T_shift": "two-sided probability of Om_SN - Om_BAO <= 0 from the exact 1-D posteriors (convolution), converted to Gaussian sigma",
+  "Q_DMAP": "min(chi2_SN+chi2_BAO) - min chi2_SN - min chi2_BAO in flat LCDM (shared parameter Omega_m, 1 dof)",
+  "gap_share_removed": "f_v = (Om_full - Om_v)/(Om_full - Om_BAO)"
+ },
+ "variant_family_per_compilation": {
+  "V1_zmin": {"rule": "keep z_HD > z_min", "z_min": [0.023, 0.05, 0.1, 0.15, 0.2, 0.3], "skip_if_no_row_removed": true},
+  "V2_zmax": {"rule": "keep z_HD <= z_max", "z_max": [0.4, 0.6, 0.8, 1.0], "skip_if_no_row_removed": true},
+  "V3_drop_lowz": "drop all LOWZ rows",
+  "V4_offset_instrument": "free additive magnitude offset delta for all LOWZ rows (flat prior); report delta, its sd, Delta chi2 (likelihood ratio, 1 dof) and Omega_m",
+  "V5_offset_redshift": "free additive offset for all rows with z_HD < 0.1 regardless of survey",
+  "V6_survey_LOO": "drop each IDSURVEY in turn (all surveys present)",
+  "V7_sys_off": {
+   "DESY5": "C_tot - C_k for each of the 23 SingleSYS covariances (sys-only files)",
+   "DESDovekie": "C_tot - [inv(G_k) - C_stat] for each of the 24 SingleSYS files (G_k = float32 inverse of stat+sys_k)",
+   "PantheonPlus": "approximate: C_tot - (g_k - g_JLA_SALT2) for the 13 groups k != JLA_SALT2 (group files are stat'+sys_k and do not add up to the released total; JLA_SALT2 has the smallest group term); secondary 'group alone': cov = g_k versus cov = g_JLA_SALT2",
+   "all": "also stat-only covariance (C_stat) as one variant"
+  },
+  "skip_rule": "a variant whose covariance is not positive definite is reported as not computable and dropped from the family"
+ },
+ "test_per_variant": {
+  "statistic": "shift Delta_v = mean Om_v - mean Om_full",
+  "null": "released covariance correct, no extra systematic: N_mock=2000 Gaussian mocks y ~ N(mu(Om_fid)+M_fid, C_tot), fiducial = full-sample MAP; every mock refit with the full sample and every variant",
+  "p_value": "two-sided, centred on mock median: p=(1+#{|D_m-med|>=|D_obs-med|})/(N+1)",
+  "secondary": "analytic Hausman z = Delta_v/sqrt(|sd_v^2 - sd_full^2|); for V4/V5 the LR p = chi2_1 sf(Delta chi2)"
+ },
+ "multiplicity": {
+  "within_compilation": "family = all computable V1-V7 shift tests; FWER by Westfall-Young single-step maxT on standardised |D_v - med_v|/sd_v using the joint mock distribution (primary); Holm (secondary); BH q-values (secondary). V4/V5 LR tests: Holm over the 2 x 3 = 6 LR tests",
+  "across_compilations": "Bonferroni x3 on within-compilation adjusted p",
+  "alpha": 0.05
+ },
+ "decision_rules": {
+  "D1_scatter": "full-sample T_gauss < 2: consistent with statistical scatter given the released covariance; 2-3: mild; >= 3: significant",
+  "D2_localisation": "a variant locates a source of the offset if its adjusted p < 0.05 AND f_v >= 0.5 (moves Om toward BAO by at least half the gap); if none: no single pre-specified subset or covariance group accounts for the offset beyond noise",
+  "D3_offset": "the low-z/high-z instrument offset accounts for the gap if under V4 T_gauss < 1 AND LR p (Holm over 6) < 0.05; compatible but not required if T_gauss < 1 and LR p >= 0.05",
+  "D4_matched_SNe": "for SNe present in two compilations (name match, |dz|<0.005): Delta mu = mu_A - mu_B after removing each compilation's best-fit M; report mean Delta mu for LOWZ and DES rows and their difference (step), with SN-bootstrap 95% CI (10000 resamples); apply the step as a fixed LOWZ offset in A and report the Omega_m change",
+  "D5_recalibration_decomposition": "DES-SN5YR -> Dovekie on the 1718 common SNe by sequential substitution: (a) DES5YR full -> DES5YR common rows; (b) swap mu of common LOWZ SNe to Dovekie values (DES5YR cov); (c) swap mu of common DES SNe; (d) swap covariance to Dovekie (common rows); (e) Dovekie full. Also the order (c) before (b). Deterministic decomposition, no p-value",
+  "D6_common_history": "joint SN+BAO fits in w0waCDM (w0 in [-3,1], wa in [-3,2], w0+wa<0) per compilation: Q_DMAP_w0wa = min chi2_joint - min chi2_SN - min chi2_BAO (each minimised in w0waCDM), reported with dof 1 and 3 as bounds; Delta chi2_joint(LCDM - w0wa); compared with Delta chi2_joint for LCDM + V4 offset. A common late-time history accounts for the residual if Q_DMAP_w0wa p >= 0.32 at dof=1",
+  "D7_shared_observations": "model-based correlation of Omega_m estimates between compilations from linearised GLS weights and the cross-covariance of matched SNe (stat parts fully correlated, sys parts either uncorrelated or fully correlated as bounds); test of compilation-pair differences Om_A - Om_B against sqrt(sA^2+sB^2-2 rho sA sB)"
+ },
+ "negative_controls": {
+  "NC1_random_splits": "1000 random row subsets of size n_LOWZ per compilation (seed 5819), free offset fit on real data: Delta chi2 vs chi2_1 (KS), rate of p<0.05 with binomial 95% CI, rank of the observed V4 Delta chi2 and |Delta Om| in the random distribution",
+  "NC2_placebo": "offsets inside single instruments where no instrumental change occurs: DES rows with z < 0.3, 0.5, 0.7; LOWZ rows with z < median(z_LOWZ); P+ also SDSS, PS1MD, SNLS rows below each survey median z. Report Delta chi2, LR p, Delta Om; expected rate of p<0.05 is 5%",
+  "NC3_calibration": "compare analytic Hausman p with mock p across the family"
+ },
+ "seeds": {"mocks": 5819, "random_splits": 5819, "bootstrap": 5819}
+}

@@ -1,0 +1,26 @@
+{
+ "earlier_work": [
+  {"ref": "arXiv:2612.06929 (Holme & Appleby 2026)", "overlap": "high", "what": "free low-z offset on DES-Dovekie (+0.038+-0.018 mag) and Pantheon+; bias-correction projection onto Omega_m"},
+  {"ref": "arXiv:2509.13220 (Ormondroyd+ 2025)", "overlap": "medium", "what": "Bayes-factor preference for a low/high-z offset in DES-5Y and Dovekie; reduces DES-DESI tension"},
+  {"ref": "arXiv:2408.07175 (Efstathiou 2024); arXiv:2501.06664 (Vincenzi+ 2025)", "overlap": "medium", "what": "matched-SN ~0.04 mag offset P+ vs DES-SN5YR and its attribution"},
+  {"ref": "arXiv:2411.11685 (Notari+ 2024); arXiv:2406.07533 (Gialamas+ 2024)", "overlap": "low-medium", "what": "low-z SNe drive the evolving-DE preference; offset marginalisation"},
+  {"ref": "arXiv:2406.06389 (O Colgain+ 2024)", "overlap": "low-medium", "what": "Omega_m vs effective redshift / z_min scans in DES 5YR"},
+  {"ref": "arXiv:2511.07517 (Popovic+ 2025)", "overlap": "medium", "what": "Dovekie recalibration: Omega_m 0.330+-0.015, -0.022 vs DES-SN5YR; no per-component attribution in the abstract"},
+  {"ref": "arXiv:2609.05053 (Camilleri+ 2026, Unite)", "overlap": "low", "what": "combined P+ and DES sample; not analysed here"},
+  {"ref": "OpenRSI physics-commons #4493 (PC-15120, same human)", "overlap": "none", "what": "BAO-side (DESI LRG2) leverage on w0wa; this work is SN-side"}
+ ],
+ "what_this_adds": [
+  "One pre-registered (prespec sha256 ed14142a...) family of cuts, survey leave-one-out and systematic switch-offs across P+, DES-SN5YR and DES-Dovekie, with null-mock calibration and Westfall-Young FWER control; result: nothing localises the gap.",
+  "Systematic-group switch-off using the released single-systematic covariances for DES-SN5YR (23) and Dovekie (24), and a documented finding that the released Pantheon+ group files do not sum to the released total.",
+  "Negative controls (1000 random splits, 15 placebo offsets) showing the offset dchi2 is chi2_1 for arbitrary splits, so the DES LOWZ offset dchi2 rank p (0.032, 0.035) is calibrated.",
+  "Quantitative decomposition of the DES-SN5YR -> Dovekie Omega_m change (-0.0217): LOWZ distance change -0.0123, robust to order and zero point.",
+  "Closure between the fitted offset difference (0.030) and the matched-SN step (0.033), and the observation that the P+ vs DES step is unchanged by Dovekie because Dovekie moved LOWZ and the low-z end of DES together (post hoc).",
+  "Same-framework comparison of a common w0waCDM history vs a LOWZ offset as explanations of the SN-BAO residual (DESI DR2, no CMB)."
+ ],
+ "overlap_risks": [
+  "The headline offset numbers for Dovekie essentially reproduce Holme & Appleby (+0.0356+-0.0162 here vs +0.038+-0.018). Must be presented as a reproduction, not a discovery.",
+  "Matched-SN step reproduces the known ~0.03-0.04 mag offset (Efstathiou; Vincenzi+); Vincenzi+ argue part of it is expected from different selection functions.",
+  "Union3 covered only via its 22-node compressed likelihood: no survey-level or systematic-level tests for Union3.",
+  "Unite (2609.05053) not analysed."
+ ]
+}

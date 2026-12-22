@@ -1,0 +1,64 @@
+{
+ "id": "PC-005819",
+ "no": 5819,
+ "title": "Late-time matter-density discrepancy between uncalibrated Type Ia supernovae and baryon acoustic oscillations",
+ "summary": "How much of the matter-density mismatch between supernova and baryon acoustic oscillation distance fits comes from statistical scatter or measurement systematics?",
+ "statement": "In a spatially flat cosmology with matter and a cosmological constant at late times, let Omega_m denote the present matter density in units of the critical density. Fitting relative type Ia supernova luminosity distances, with the absolute magnitude free, gives Omega_m = 0.334 ± 0.018 for Pantheon+. Fitting DESI DR2 baryon acoustic oscillation (BAO) distances with the absolute ruler scale free gives 0.2975 ± 0.0086. The offset is sample-dependent, and recalibration has reduced it for the DES supernova sample. A rescaling of the early-time BAO ruler alone leaves these separate late-time shape fits invariant when the expansion history has the same flat LambdaCDM form. Determine how much of the remaining offset between the supernova and BAO distance shapes can be explained by statistical scatter and redshift-dependent observational systematics, and whether a common late-time expansion history can account for any residual. Test the explanation against the distance-data covariances across the supernova compilations, accounting for shared observations.",
+ "field": "cosmology",
+ "sub": "dark-energy-and-expansion",
+ "also": [
+  "astrophysics"
+ ],
+ "tags": [
+  "matter density parameter",
+  "baryon acoustic oscillations",
+  "Type Ia supernovae",
+  "Hubble tension",
+  "modified recombination",
+  "dynamical dark energy"
+ ],
+ "type": "explain_phenomenon",
+ "status": "partially_resolved",
+ "recently_solved": false,
+ "year": 2024,
+ "evidence": "E2",
+ "tier": "research_frontier",
+ "checked": "2026-12-01",
+ "sources": [
+  {
+   "venue": "Nature Astronomy",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2503.09599",
+   "role": "posed"
+  },
+  {
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2603.05472",
+   "role": "progress"
+  },
+  {
+   "title": "Geometric obstruction to resolving the Hubble tension: orthogonality of scale and shape in distance measurements",
+   "venue": "Physical Review D",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2606.12822",
+   "role": "restated as open"
+  }
+ ],
+ "verification": "expert",
+ "settled": [
+  {
+   "text": "Proves that sound-horizon rescaling leaves the BAO-SN Omega_m gap invariant and that smooth late-time w(z) deformations required by BAO and Pantheon+ are anti-aligned (cos theta = -0.97), leaving inter-dataset and H_0 tensions unresolved.",
+   "url": "https://arxiv.org/abs/2606.12822",
+   "locator": ""
+  },
+  {
+   "text": "Studies late-time dark-energy and calibration degeneracies across DESI BAO and SN compilations without resolving the physical/systematic origin of the uncalibrated Omega_m offset.",
+   "url": "https://arxiv.org/abs/2504.16868",
+   "locator": ""
+  }
+ ],
+ "difficulty": 1,
+ "entry_point": "Refit Pantheon+ subsamples with varied calibration and redshift cuts to locate the source of the Ω_m offset.",
+ "importance": 3,
+ "importance_why": "Explaining the supernova versus BAO matter density offset would bear directly on whether current data favour evolving dark energy over a cosmological constant."
+}

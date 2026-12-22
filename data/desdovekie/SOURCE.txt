@@ -1,0 +1,14 @@
+source: https://github.com/des-science/DES-SN5YR (main, DES-Dovekie) @ c9a4fcafc4cbd19bd750dee47fc76194a45c181f
+downloaded: 2026-12-22T09:22:29Z
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv
+2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf  DES-Dovekie_HD.csv
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/DES-Dovekie_Metadata.csv
+45ad71f8470eaecfe2b386699ef66b26b0717c50f445d5f32941988d32c75388  DES-Dovekie_Metadata.csv
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/STAT%2BSYS.npz
+ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b  STAT+SYS.npz
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/STATONLY.npz
+ba596d4f035530e53bf5bf2c24359e2dc00ef6449661a30c83bdbe50ae26f6b2  STATONLY.npz
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/README.md
+7afa1b4c11f465d90eeb0352eb4ca0721f2baa856f545e16ac24af9aa067cf7e  README.md
+url: https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/DES-Dovekie-SN_Likelihood.py
+78526c0e6013619e3586a5509be504f0bc5f0461d1e55a3d5bec0154353645ff  DES-Dovekie-SN_Likelihood.py

@@ -1,0 +1,6 @@
+  placebo DES_z<0.3                    n= 209 delta -0.0202+-0.0117(marg) dchi2 2.95 p 0.086 shift +0.0041
+  placebo DES_z<0.5                    n= 761 delta -0.0154+-0.0085(marg) dchi2 3.28 p 0.070 shift +0.0031
+  placebo DES_z<0.7                    n=1376 delta -0.0115+-0.0097(marg) dchi2 1.43 p 0.231 shift -0.0065
+  placebo LOWZ_z<median(0.0384)        n=  97 delta +0.0214+-0.0156(marg) dchi2 1.91 p 0.167 shift -0.0092
+DESY5 V4 delta (marginal over Om) +0.0355 +- 0.0167 (conditional sd 0.0117); V5 +0.0371 +- 0.0166
+DESY5 NC1: KS p 0.855 mean dchi2 1.020 rate(p<.05) 0.057 [0.043,0.073]; V4 dchi2 4.62 rank p 0.0320, |shift| 0.0353 rank p 0.0010

@@ -1,0 +1,9 @@
+  placebo DES_z<0.3                    n=  64 delta -0.0201+-0.0182(marg) dchi2 1.22 p 0.269 shift +0.0003
+  placebo DES_z<0.5                    n= 154 delta -0.0165+-0.0128(marg) dchi2 1.68 p 0.195 shift -0.0033
+  placebo DES_z<0.7                    n= 196 delta -0.0262+-0.0123(marg) dchi2 4.57 p 0.033 shift -0.0102
+  placebo LOWZ_z<median(0.0273)        n= 303 delta -0.0033+-0.0137(marg) dchi2 0.05 p 0.815 shift +0.0009
+  placebo SDSS_z<median(0.205)         n= 160 delta -0.0086+-0.0118(marg) dchi2 0.53 p 0.467 shift +0.0022
+  placebo PS1MD_z<median(0.301)        n= 134 delta -0.0036+-0.0130(marg) dchi2 0.08 p 0.783 shift +0.0002
+  placebo SNLS_z<median(0.584)         n=  79 delta +0.0269+-0.0197(marg) dchi2 1.86 p 0.173 shift +0.0054
+PantheonPlus V4 delta (marginal over Om) +0.0052 +- 0.0134 (conditional sd 0.0106); V5 +0.0090 +- 0.0135
+PantheonPlus NC1: KS p 0.073 mean dchi2 1.049 rate(p<.05) 0.046 [0.034,0.061]; V4 dchi2 0.17 rank p 0.6783, |shift| 0.0052 rank p 0.0010

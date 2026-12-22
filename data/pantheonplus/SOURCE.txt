@@ -1,0 +1,10 @@
+source: https://github.com/PantheonPlusSH0ES/DataRelease @ 82af1443540fa9e046c317545c9b93cbbad573f8
+downloaded: 2026-12-22T09:21:28Z
+url: https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat
+1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8  Pantheon+SH0ES.dat
+url: https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov
+abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc  Pantheon+SH0ES_STAT+SYS.cov
+url: https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STATONLY.cov
+9f177129a332735d3637affd20054080d5260815f3ca0809120c05b2c902297f  Pantheon+SH0ES_STATONLY.cov
+url: https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/README
+e2b0d262757f01c1794a938c78d32600a21e289b2a0320e5c660c4c6fc9aa87e  README
